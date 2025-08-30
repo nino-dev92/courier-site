@@ -1,0 +1,52 @@
+.hero {
+  background-image: url(../images/tracking-images/hero.png);
+  height: 45rem;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-color: rgb(54, 50, 50);
+  background-blend-mode: overlay;
+}
+.table,
+th,
+td {
+  border: 1px solid white;
+  padding: 10px;
+  color: white;
+  font-weight: 700;
+}
+.tracking-details-container {
+  //   padding: 5rem;
+  justify-items: center;
+}
+.table {
+  .caption {
+    margin: 5rem;
+  }
+}
+.btn-container {
+  margin-top: 4rem;
+  .btn {
+    border: none;
+    background-color: red;
+    color: white;
+    height: 4rem;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.4s;
+    &:hover {
+      background-color: rgb(202, 7, 7);
+      font-weight: 500;
+    }
+  }
+}
+@media (min-width: 400px) {
+  .table,
+  th,
+  td {
+    border: 1px solid white;
+    padding: 10px;
+    color: white;
+    font-weight: 200;
+  }
+}

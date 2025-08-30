@@ -1,0 +1,94 @@
+.footer {
+  background-image: url(../images/footer-images/view-plane-boxes.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-color: rgb(25, 22, 22);
+  background-blend-mode: overlay;
+  height: 20rem;
+  padding: 1rem;
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+  justify-content: space-around;
+}
+.footer p {
+  max-width: 27ch;
+  color: grey;
+  font-size: 20px;
+  font-weight: bold;
+  flex: 1;
+}
+.footer a {
+  text-align: center;
+  font-size: 1.1rem;
+  text-decoration: none;
+  color: gray;
+  font-weight: bold;
+  transition: 0.4s;
+}
+.footer a:hover {
+  color: white;
+  transform: scaleX(1.1);
+}
+.footer ul {
+  list-style-type: circle;
+  font-weight: bold;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  color: grey;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.footer-second-side {
+  margin-top: 1.9rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1rem;
+}
+.footer-second-side h4 {
+  text-align: center;
+  margin-block: 0;
+  padding: none;
+  color: grey;
+}
+
+.footer-third-side {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1.5rem;
+}
+.footer-third-side h4 {
+  text-align: center;
+  margin-block: 0;
+  padding: none;
+  color: grey;
+}
+
+@media screen and (max-width: 500px) {
+  .footer {
+    display: flex;
+    flex-direction: column;
+    height: 60rem;
+    align-items: center;
+    text-align: center;
+  }
+}
+@media (max-width: 800px) {
+  .footer {
+    display: flex;
+    flex-direction: column;
+    height: 60rem;
+    align-items: center;
+    text-align: center;
+  }
+}/*# sourceMappingURL=footer.css.map */
